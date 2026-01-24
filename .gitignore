@@ -1,0 +1,17 @@
+# Secrets
+.env
+*.pem
+*.key
+*.rdp
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporaires
+tmp/
+temp/
